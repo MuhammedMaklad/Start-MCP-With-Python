@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "study-python-mcp": {
+      "name": "study-python-mcp",
+      "description": "A Python MCP server for studying and learning purposes.",
+      "entry_point": "weather.py",
+      "dependencies": ["httpx"]
+    }
+  }
+}

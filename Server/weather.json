@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "weather": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp[cli]",
+        "--",
+        "mcp",
+        "run",
+        "D:/MCP/MCP Repo/Server/weather.py"
+      ]
+    }
+  }
+}
