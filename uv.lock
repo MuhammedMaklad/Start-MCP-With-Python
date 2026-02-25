@@ -710,6 +710,7 @@ dependencies = [
     { name = "langchain-groq" },
     { name = "mcp", extra = ["cli"] },
     { name = "mcp-use" },
+    { name = "nest-asyncio" },
 ]
 
 [package.metadata]
@@ -722,6 +723,7 @@ requires-dist = [
     { name = "langchain-groq", specifier = ">=1.1.2" },
     { name = "mcp", extras = ["cli"], specifier = ">=1.26.0" },
     { name = "mcp-use", specifier = ">=1.6.0" },
+    { name = "nest-asyncio", specifier = ">=1.6.0" },
 ]
 
 [[package]]

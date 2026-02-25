@@ -13,4 +13,5 @@ dependencies = [
     "langchain-groq>=1.1.2",
     "mcp-use>=1.6.0",
     "mcp[cli]>=1.26.0",
+    "nest-asyncio>=1.6.0",
 ]
